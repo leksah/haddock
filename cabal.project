@@ -1,4 +1,4 @@
-with-compiler: ghc-9.7
+with-compiler: ghc-9.10
 
 packages: ./
           ./haddock-api
