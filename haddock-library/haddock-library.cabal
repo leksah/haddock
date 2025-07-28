@@ -30,8 +30,10 @@ tested-with:          GHC == 7.4.2
                     , GHC == 9.0.1
                     , GHC == 9.2.0
 
-extra-source-files:
+extra-doc-files:
   CHANGES.md
+
+extra-source-files:
   fixtures/examples/*.input
   fixtures/examples/*.parsed
 
