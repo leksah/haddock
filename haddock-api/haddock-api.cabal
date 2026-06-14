@@ -80,6 +80,7 @@ library
 
   exposed-modules:
     Documentation.Haddock
+    Haddock.Types
 
   other-modules:
     Haddock
@@ -114,7 +115,6 @@ library
     Haddock.Backends.Hyperlinker.Types
     Haddock.Backends.Hyperlinker.Utils
     Haddock.ModuleTree
-    Haddock.Types
     Haddock.Doc
     Haddock.Version
     Haddock.InterfaceFile
@@ -166,7 +166,6 @@ test-suite spec
     Haddock.ModuleTree
     Haddock.Options
     Haddock.Parser
-    Haddock.Types
     Haddock.Utils
     Haddock.Utils.Json
     Haddock.Utils.Json.Types
